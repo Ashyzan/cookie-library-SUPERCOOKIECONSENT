@@ -215,3 +215,14 @@ exact,tk_ai,,analytics,woocommerce-jetpack,
 exact,tk_qs,,analytics,wordpress,
 exact,sbjs_session,,analytics,woocommerce,
 exact,sbjs_first,,analytics,woocommerce,
+exact,_iub_previous_preference_id,,necessary,iubenda,ID della scelta di consenso precedente
+prefix,et-pb-recent-items-,,necessary,divi,Elementi recenti del builder
+prefix,wc_cart_hash_,,necessary,woocommerce,Impronta carrello (localStorage)
+exact,storeApiNonce,,necessary,woocommerce,"Nonce Store API (carrello e checkout a blocchi, localStorage)"
+prefix,et-cloud.,,necessary,divi,Preferenze Divi Cloud (localStorage)
+prefix,emaillog_upsell_,,necessary,email-log,Banner versione Pro (localStorage)
+prefix,notifyOrder,,necessary,order-notifications,Notifiche nuovi ordini (localStorage)
+exact,woo-connect-notice-settings-dismissed,,necessary,woocommerce,Avviso admin chiuso (localStorage)
+prefix,wc_remote_logging_,,necessary,woocommerce,Log errori remoto (localStorage)
+exact,customer-effort-score-exit-page,,necessary,woocommerce,Sondaggi admin (localStorage)
+prefix,rm_table_columns_,,necessary,rank-math,Colonne tabelle admin (localStorage)
