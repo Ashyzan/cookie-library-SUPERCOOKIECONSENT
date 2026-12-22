@@ -1,0 +1,1 @@
+Carica qui gli export CSV del plugin: GitHub li importa da solo in cookies.csv.

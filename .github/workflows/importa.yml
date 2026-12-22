@@ -1,0 +1,42 @@
+name: Importa export cookie
+
+# Parte da solo quando carichi un CSV nella cartella nuovi/ (anche dal sito di GitHub).
+on:
+  push:
+    paths: ['nuovi/*.csv']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: importa-cookie
+  cancel-in-progress: false
+
+jobs:
+  importa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Unisci gli export a cookies.csv
+        run: python3 scripts/importa.py
+
+      # Se la libreria risultante ha errori il job si ferma qui e non salva niente.
+      - name: Controlla la libreria
+        run: python3 scripts/validate.py cookies.csv
+
+      - name: Salva
+        run: |
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "Niente da salvare."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A cookies.csv nuovi
+          git commit -m "Importate regole cookie da nuovi/"
+          git push
