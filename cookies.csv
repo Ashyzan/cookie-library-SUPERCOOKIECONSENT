@@ -203,3 +203,5 @@ prefix,cto_bundle,,marketing,other-marketing,
 prefix,criteo,,marketing,other-marketing,
 prefix,taboola,,marketing,other-marketing,
 prefix,wp-resetpass-,,necessary,wordpress-auth,
+prefix,WP_PREFERENCES_USER_,,necessary,wordpress-core,"Preferenze editor (localStorage, solo admin)"
+prefix,WP_DATA_USER_,,necessary,wordpress-core,"Dati editor (localStorage, solo admin)"
