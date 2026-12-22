@@ -205,3 +205,13 @@ prefix,taboola,,marketing,other-marketing,
 prefix,wp-resetpass-,,necessary,wordpress-auth,
 prefix,WP_PREFERENCES_USER_,,necessary,wordpress-core,"Preferenze editor (localStorage, solo admin)"
 prefix,WP_DATA_USER_,,necessary,wordpress-core,"Dati editor (localStorage, solo admin)"
+prefix,_iub_cs-,,necessary,iubenda,
+exact,sbjs_migrations,,analytics,woocommerce,
+exact,sbjs_current_add,,analytics,woocommerce,
+exact,sbjs_first_add,,analytics,woocommerce,
+exact,sbjs_current,,analytics,woocommerce,
+exact,sbjs_udata,,analytics,woocommerce,
+exact,tk_ai,,analytics,woocommerce-jetpack,
+exact,tk_qs,,analytics,wordpress,
+exact,sbjs_session,,analytics,woocommerce,
+exact,sbjs_first,,analytics,woocommerce,
